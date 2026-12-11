@@ -1,0 +1,27 @@
+name: Gidrolock Wi-Fi module
+products:
+  - id: alo2cxxaymxvhplk
+    manufacturer: Gidrolock
+    model: Wi-Fi Tuya module
+entities:
+  - entity: valve
+    class: water
+    dps:
+      - id: 1
+        type: boolean
+        name: valve
+  - entity: sensor
+    class: battery
+    category: diagnostic
+    dps:
+      - id: 8
+        type: string
+        name: sensor
+        unit: "%"
+        mapping:
+          - dps_val: low
+            value: 10
+          - dps_val: middle
+            value: 50
+          - dps_val: high
+            value: 100
